@@ -1,7 +1,8 @@
 Pods/
 *_DoNotShip/
 .DS_Store
-build/
+/build/
+Il2CppOutputProject/IL2CPP/build/deploy_x86_64/
 DerivedData/
 *.xcarchive
 *.ipa
