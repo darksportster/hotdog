@@ -609,6 +609,36 @@ struct __StaticArrayInitTypeSizeU3D16_tFB2D94E174C3DFBC336BBEE6AD92E07462831A23
 	};
 };
 #pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D1622_t11455C520B6A28BB424921C19AA2335715A934F4 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D1622_t11455C520B6A28BB424921C19AA2335715A934F4__padding[1622];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D983_tBD652EBE23A62CC27DB4097F47DB080C9C3E4F26 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D983_tBD652EBE23A62CC27DB4097F47DB080C9C3E4F26__padding[983];
+	};
+};
+#pragma pack(pop, tp)
 struct CameraClearFlags_t91B921013F611457A09B92EF9C6B218CECF67202 
 {
 	int32_t ___value__;
@@ -1281,6 +1311,8 @@ struct Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62  : public MaskableGraphic_
 struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields
 {
 	__StaticArrayInitTypeSizeU3D16_tFB2D94E174C3DFBC336BBEE6AD92E07462831A23 ___5C59E6FD95B3FAE3D4E436BD589AD18DBF37D903EAD5BDCD3C89DB9ED5A55186;
+	__StaticArrayInitTypeSizeU3D1622_t11455C520B6A28BB424921C19AA2335715A934F4 ___5DC4D4F32C8ADD7BD0721DDC36D6AD43BC69A5DA7AF9A7C7CDD72A27DFFC26E9;
+	__StaticArrayInitTypeSizeU3D983_tBD652EBE23A62CC27DB4097F47DB080C9C3E4F26 ___64631FE269C16BB11D98F07043451A809C806A1524CCD47A57469634EB408C56;
 };
 struct String_t_StaticFields
 {
@@ -2428,7 +2460,7 @@ IL_0030:
 		String_t* L_12;
 		L_12 = FirstPersonKioskController_get_CurrentPrompt_mF41196A9D3959498AB851E957D1C3BDC591EA43B_inline(L_11, NULL);
 		NullCheck(L_10);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_10, L_12);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_10, L_12);
 	}
 
 IL_0060:
@@ -2482,7 +2514,7 @@ IL_008f:
 IL_00a4:
 	{
 		NullCheck(G_B10_1);
-		VirtualActionInvoker1< String_t* >::Invoke(71, G_B10_1, G_B10_0);
+		VirtualActionInvoker1< String_t* >::Invoke(75, G_B10_1, G_B10_0);
 	}
 
 IL_00a9:
@@ -2579,7 +2611,7 @@ IL_00f7:
 IL_0116:
 	{
 		NullCheck(G_B19_1);
-		VirtualActionInvoker1< String_t* >::Invoke(71, G_B19_1, G_B19_0);
+		VirtualActionInvoker1< String_t* >::Invoke(75, G_B19_1, G_B19_0);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_42 = __this->___orderTitleText;
 		CustomerAgent_t6088A34B0318F9002DC621CF2442F5C01029FD94* L_43 = V_0;
 		NullCheck(L_43);
@@ -2648,7 +2680,7 @@ IL_0173:
 IL_0178:
 	{
 		NullCheck(G_B25_1);
-		VirtualActionInvoker1< String_t* >::Invoke(71, G_B25_1, G_B25_0);
+		VirtualActionInvoker1< String_t* >::Invoke(75, G_B25_1, G_B25_0);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_53 = __this->___patienceBarFill;
 		CustomerAgent_t6088A34B0318F9002DC621CF2442F5C01029FD94* L_54 = V_0;
 		NullCheck(L_54);
@@ -2676,7 +2708,7 @@ IL_01b0:
 	{
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_62 = __this->___orderTitleText;
 		NullCheck(L_62);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_62, _stringLiteral8B7A9BFA9DBF4FA820F0CA7479F14A8A32B5AB20);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_62, _stringLiteral8B7A9BFA9DBF4FA820F0CA7479F14A8A32B5AB20);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_63 = __this->___orderTitleText;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_64;
 		memset((&L_64), 0, sizeof(L_64));
@@ -2685,7 +2717,7 @@ IL_01b0:
 		VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_63, L_64);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_65 = __this->___orderBodyText;
 		NullCheck(L_65);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_65, _stringLiteral1846D1E3661B221863C06C7770B8DFAE612C3979);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_65, _stringLiteral1846D1E3661B221863C06C7770B8DFAE612C3979);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_66 = __this->___patienceBarFill;
 		NullCheck(L_66);
 		Image_set_fillAmount_m8A9B55F47F966A3214EAC4ACBFE198776A98FAA7(L_66, (1.0f), NULL);
@@ -2729,7 +2761,7 @@ IL_021e:
 	{
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_75 = __this->___alertText;
 		NullCheck(L_75);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_75, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_75, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 	}
 
 IL_0268:
@@ -2764,7 +2796,7 @@ IL_0268:
 	{
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_82 = __this->___subtitleText;
 		NullCheck(L_82);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_82, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_82, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 	}
 
 IL_02b2:
@@ -2868,7 +2900,7 @@ IL_001c:
 		String_t* L_33;
 		L_33 = String_Format_m918500C1EFB475181349A79989BB79BB36102894(_stringLiteral85DBA005DB0DB61178EE21CA60276F307465FEC7, L_27, NULL);
 		NullCheck(L_5);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_5, L_33);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_5, L_33);
 		return;
 	}
 }
@@ -2899,7 +2931,7 @@ IL_000f:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_2 = __this->___alertText;
 		String_t* L_3 = ___0_msg;
 		NullCheck(L_2);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_2, L_3);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_2, L_3);
 		__this->___alertTimer = (4.5f);
 		return;
 	}
@@ -2936,7 +2968,7 @@ IL_000f:
 		String_t* L_5;
 		L_5 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(L_3, _stringLiteralB4B7E2C1230709693F958484EC1F795412676C76, L_4, _stringLiteralC62C64F00567C5368CAE37F4E64E1E82FF785677, NULL);
 		NullCheck(L_2);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_2, L_5);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_2, L_5);
 		__this->___subtitleTimer = (5.5f);
 		return;
 	}
@@ -3006,7 +3038,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameHUD_OnGameOver_m1B7368D7F4A84ADD30DD
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_2 = __this->___gameOverReasonText;
 		String_t* L_3 = ___0_reason;
 		NullCheck(L_2);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_2, L_3);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_2, L_3);
 	}
 
 IL_001a:
@@ -3156,7 +3188,7 @@ IL_0039:
 IL_0054:
 	{
 		NullCheck(G_B7_1);
-		VirtualActionInvoker1< String_t* >::Invoke(71, G_B7_1, G_B7_0);
+		VirtualActionInvoker1< String_t* >::Invoke(75, G_B7_1, G_B7_0);
 	}
 
 IL_0059:
@@ -3226,7 +3258,7 @@ IL_008d:
 		String_t* L_33;
 		L_33 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralDF7305D6E5DE9D9971A691AE49CC25E1F4D86681, L_30, L_32, NULL);
 		NullCheck(L_27);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_27, L_33);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_27, L_33);
 	}
 
 IL_00d0:
@@ -3293,7 +3325,7 @@ IL_00f8:
 		String_t* L_51;
 		L_51 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralF7C92882ACDA645E461A8E4EDF284CF0DE3AFD2D, L_48, L_50, NULL);
 		NullCheck(L_45);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_45, L_51);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_45, L_51);
 	}
 
 IL_013b:
@@ -3574,7 +3606,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameHUD_OnNightWon_mEAA6CB56DFEE1CC0A2DD
 		String_t* L_13;
 		L_13 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral418B9181594D688494D6526FEB2FF2F36B41906A, L_8, L_12, NULL);
 		NullCheck(L_4);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_4, L_13);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_4, L_13);
 	}
 
 IL_004e:
@@ -4095,7 +4127,7 @@ IL_00a1:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_119;
 		L_119 = GameHUD_CreateText_mE0C1D113F0FE6A84D520F7AD5BE301B65BA58186(__this, _stringLiteral0D279102FDE9CD0803CB49550ED30A863851D02A, L_114, L_115, ((int32_t)19), 0, L_116, L_117, L_118, NULL);
 		NullCheck(L_119);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_119, _stringLiteralD1CB9C635D8C018F5359CCE9F94282FB06FF3C1C);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_119, _stringLiteralD1CB9C635D8C018F5359CCE9F94282FB06FF3C1C);
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		bool L_120;
 		L_120 = Application_get_isMobilePlatform_mE0BBFDE72BBFE5877581FA67DDBBFC397608AFCA(NULL);
@@ -4529,7 +4561,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651
 		L_13 = GameHUD_CreateCenteredText_m070B62E92E678E7959A1680DF0E21DF436D6A1B3(__this, _stringLiteral40E83ACCE0D042A519B971EC5FA530E519DEAD8E, L_8, L_9, ((int32_t)64), L_10, L_11, L_12, NULL);
 		String_t* L_14 = ___3_title;
 		NullCheck(L_13);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_13, L_14);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_13, L_14);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62** L_15 = ___9_bodyOut;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_16 = V_0;
 		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_17 = ___2_font;
@@ -4549,7 +4581,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_23 = *((Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62**)L_22);
 		String_t* L_24 = ___4_body;
 		NullCheck(L_23);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_23, L_24);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_23, L_24);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_25 = V_0;
 		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_26 = ___2_font;
 		String_t* L_27 = ___5_btn1Label;
@@ -5007,7 +5039,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651
 		L_27 = GameHUD_CreateCenteredText_m070B62E92E678E7959A1680DF0E21DF436D6A1B3(__this, _stringLiteral21C54BF860BF41F6CB5FA90618AD96345DB385CD, L_22, L_23, ((int32_t)26), L_24, L_25, L_26, NULL);
 		String_t* L_28 = ___3_label;
 		NullCheck(L_27);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_27, L_28);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_27, L_28);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_29 = V_0;
 		return L_29;
 	}
@@ -5254,7 +5286,7 @@ IL_002e:
 		String_t* L_12;
 		L_12 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral0F9D17494DC4F782335402968B48FF276960C6D2, L_9, L_11, NULL);
 		NullCheck(L_6);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_6, L_12);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_6, L_12);
 	}
 
 IL_0062:
@@ -5877,7 +5909,7 @@ IL_0071:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_45;
 		L_45 = MainMenuController_CreateText_mDD5443335A821EF5B6C780560DF7878AFF21DBD1(__this, _stringLiteral40E83ACCE0D042A519B971EC5FA530E519DEAD8E, L_40, L_41, ((int32_t)84), L_42, L_43, L_44, NULL);
 		NullCheck(L_45);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_45, _stringLiteralDF3B300831E12367C1EE7611A97F6E3F105C4D03);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_45, _stringLiteralDF3B300831E12367C1EE7611A97F6E3F105C4D03);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_46 = V_3;
 		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_47 = V_1;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_48;
@@ -5892,7 +5924,7 @@ IL_0071:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_51;
 		L_51 = MainMenuController_CreateText_mDD5443335A821EF5B6C780560DF7878AFF21DBD1(__this, _stringLiteralB9274343175B90D8878C39248E817059E210CE10, L_46, L_47, ((int32_t)28), L_48, L_49, L_50, NULL);
 		NullCheck(L_51);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_51, _stringLiteral946B2196E09D8FC7148FE04C49C0C5E4689C60C0);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_51, _stringLiteral946B2196E09D8FC7148FE04C49C0C5E4689C60C0);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_52 = V_3;
 		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_53 = V_1;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_54;
@@ -6047,7 +6079,7 @@ IL_0071:
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___statusMessageText), (void*)L_112);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_113 = __this->___statusMessageText;
 		NullCheck(L_113);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_113, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_113, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_114 = V_3;
 		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_115 = V_1;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_116;
@@ -6199,7 +6231,7 @@ IL_0527:
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_148;
 		L_148 = MainMenuController_CreateText_mDD5443335A821EF5B6C780560DF7878AFF21DBD1(__this, _stringLiteralF29421934EEEA6A2F46B56CCE672DE2E76D5850C, L_143, L_144, ((int32_t)21), L_145, L_146, L_147, NULL);
 		NullCheck(L_148);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_148, _stringLiteral1CA22AB767FA90BEA8C23550F50984234245313D);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_148, _stringLiteral1CA22AB767FA90BEA8C23550F50984234245313D);
 		return;
 	}
 }
@@ -6292,7 +6324,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuController_OnPlayOrUnlockClicked
 		String_t* L_23;
 		L_23 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteral08E8772F4801A2015C474BBA830F18D02A07DF3E, L_16, L_18, L_22, NULL);
 		NullCheck(L_13);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_13, L_23);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_13, L_23);
 		AdManager_t3BAB22449ACD20ECBA0FB9832100DBEF16530F56* L_24;
 		L_24 = AdManager_get_Instance_m55AAB679E09AA70D9942F33CCF06986646D4C22B_inline(NULL);
 		U3CU3Ec__DisplayClass18_0_t74E37E63FF95585CBE14376D04BF3F191F3F7170* L_25 = V_0;
@@ -6309,7 +6341,7 @@ IL_00a2:
 	{
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_28 = __this->___statusMessageText;
 		NullCheck(L_28);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_28, _stringLiteral5E038E86A4ADFC7791DB690D9BF9C06A3A203D9E);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_28, _stringLiteral5E038E86A4ADFC7791DB690D9BF9C06A3A203D9E);
 		AdManager_t3BAB22449ACD20ECBA0FB9832100DBEF16530F56* L_29;
 		L_29 = AdManager_get_Instance_m55AAB679E09AA70D9942F33CCF06986646D4C22B_inline(NULL);
 		AdManager_t3BAB22449ACD20ECBA0FB9832100DBEF16530F56* L_30 = L_29;
@@ -6369,7 +6401,7 @@ IL_00c2:
 		String_t* L_43;
 		L_43 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralF1F675982F0E378E000736E8828952685822CD7A, L_40, L_42, NULL);
 		NullCheck(L_37);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_37, L_43);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_37, L_43);
 		AdManager_t3BAB22449ACD20ECBA0FB9832100DBEF16530F56* L_44;
 		L_44 = AdManager_get_Instance_m55AAB679E09AA70D9942F33CCF06986646D4C22B_inline(NULL);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_45 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
@@ -6452,7 +6484,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuController_RefreshChapterUI_m93B
 		String_t* L_15;
 		L_15 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteralD32C4BA8CB356FE9CEA3C0C71E00D81DEEABED5E, L_8, L_11, L_14, NULL);
 		NullCheck(L_5);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_5, L_15);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_5, L_15);
 	}
 
 IL_0057:
@@ -6521,7 +6553,7 @@ IL_00b6:
 IL_00d1:
 	{
 		NullCheck(G_B8_1);
-		VirtualActionInvoker1< String_t* >::Invoke(71, G_B8_1, G_B8_0);
+		VirtualActionInvoker1< String_t* >::Invoke(75, G_B8_1, G_B8_0);
 		goto IL_0129;
 	}
 
@@ -6546,7 +6578,7 @@ IL_00d8:
 		String_t* L_41;
 		L_41 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral354A6E0E0E23FFC65E00286FEAB0D753EF2380A9, L_38, L_40, NULL);
 		NullCheck(L_35);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_35, L_41);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_35, L_41);
 	}
 
 IL_0129:
@@ -6656,7 +6688,7 @@ IL_0192:
 IL_01b8:
 	{
 		NullCheck(G_B20_1);
-		VirtualActionInvoker1< String_t* >::Invoke(71, G_B20_1, G_B20_0);
+		VirtualActionInvoker1< String_t* >::Invoke(75, G_B20_1, G_B20_0);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_67 = __this->___playButtonBg;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_68;
 		memset((&L_68), 0, sizeof(L_68));
@@ -6684,7 +6716,7 @@ IL_01e2:
 		String_t* L_80;
 		L_80 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteral03359A0883140BBF586787DFBF30B6631BD123B4, L_74, L_77, L_79, NULL);
 		NullCheck(L_71);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_71, L_80);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_71, L_80);
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_81 = __this->___playButtonBg;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_82;
 		memset((&L_82), 0, sizeof(L_82));
@@ -6849,7 +6881,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE
 		L_28 = MainMenuController_CreateText_mDD5443335A821EF5B6C780560DF7878AFF21DBD1(__this, _stringLiteral21C54BF860BF41F6CB5FA90618AD96345DB385CD, L_23, L_24, ((int32_t)26), L_25, L_26, L_27, NULL);
 		String_t* L_29 = ___3_label;
 		NullCheck(L_28);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_28, L_29);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_28, L_29);
 		return L_10;
 	}
 }
@@ -6938,7 +6970,7 @@ IL_0046:
 		__this->___playAdProgress = 0;
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_10 = __this->___statusMessageText;
 		NullCheck(L_10);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_10, _stringLiteral0D71850C40B3F65DD82DB1717ED7B1FC42EB440D);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_10, _stringLiteral0D71850C40B3F65DD82DB1717ED7B1FC42EB440D);
 		MainMenuController_RefreshChapterUI_m93B5A137184BEBB4492EB159DD3BEBFBB39174D0(__this, NULL);
 		return;
 	}
@@ -7007,7 +7039,7 @@ IL_001b:
 		String_t* L_7;
 		L_7 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral48D5191FAAEE9A294BEE783DA97F4FD01C7C8856, L_4, L_6, NULL);
 		NullCheck(L_1);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_1, L_7);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_1, L_7);
 		MainMenuController_RefreshChapterUI_m93B5A137184BEBB4492EB159DD3BEBFBB39174D0(__this, NULL);
 		return;
 	}
@@ -7119,7 +7151,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass18_0_U3COnPlayOrUnl
 		String_t* L_14;
 		L_14 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteralB13B950A21EB91E5310B017845BB571A00F963B3, L_9, L_11, L_13, NULL);
 		NullCheck(L_6);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_6, L_14);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_6, L_14);
 		goto IL_0088;
 	}
 
@@ -7139,7 +7171,7 @@ IL_0057:
 		String_t* L_25;
 		L_25 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteral8E01D7551CD6E2A8AB335D0F9FA2BF2E6338CB69, L_19, L_21, L_24, NULL);
 		NullCheck(L_16);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_16, L_25);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_16, L_25);
 	}
 
 IL_0088:
@@ -8442,7 +8474,7 @@ IL_006d:
 		Text_set_font_mA0D2999281A72029A5BC7294A886C5674F07DC5F(L_20, L_21, NULL);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_22 = L_20;
 		NullCheck(L_22);
-		VirtualActionInvoker1< String_t* >::Invoke(71, L_22, _stringLiteralFCA82CE31CBA034DE18B013CA58C969EBE00646A);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_22, _stringLiteralFCA82CE31CBA034DE18B013CA58C969EBE00646A);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_23 = L_22;
 		NullCheck(L_23);
 		Text_set_fontSize_m426338B0A2CDA58609028FFD471EF5F2C9F364D4(L_23, ((int32_t)24), NULL);
@@ -9102,6 +9134,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CRunSplashSequenceU3Ed__17_S
 		return L_0;
 	}
 }
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif

@@ -17643,7 +17643,7 @@ FINALLY_0149:
 				L_6 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(5, __this);
 				NullCheck(L_6);
 				bool L_7;
-				L_7 = InterfaceFuncInvoker0< bool >::Invoke(5, IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D_il2cpp_TypeInfo_var, L_6);
+				L_7 = InterfaceFuncInvoker0< bool >::Invoke(6, IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D_il2cpp_TypeInfo_var, L_6);
 				V_3 = L_7;
 				bool L_8 = V_3;
 				if (!L_8)
@@ -18104,7 +18104,7 @@ IL_0012:
 		L_4 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(5, __this);
 		NullCheck(L_4);
 		bool L_5;
-		L_5 = InterfaceFuncInvoker0< bool >::Invoke(5, IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D_il2cpp_TypeInfo_var, L_4);
+		L_5 = InterfaceFuncInvoker0< bool >::Invoke(6, IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D_il2cpp_TypeInfo_var, L_4);
 		V_1 = L_5;
 		bool L_6 = V_1;
 		if (!L_6)
@@ -18142,7 +18142,7 @@ IL_0058:
 		int32_t L_15;
 		L_15 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_13, L_14, List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D_RuntimeMethod_var);
 		NullCheck(L_12);
-		InterfaceActionInvoker1< int32_t >::Invoke(6, IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D_il2cpp_TypeInfo_var, L_12, L_15);
+		InterfaceActionInvoker1< int32_t >::Invoke(10, IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D_il2cpp_TypeInfo_var, L_12, L_15);
 		int32_t L_16 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
 	}
@@ -18787,7 +18787,7 @@ IL_0020:
 		L_7 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(5, __this);
 		NullCheck(L_7);
 		bool L_8;
-		L_8 = InterfaceFuncInvoker0< bool >::Invoke(5, IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D_il2cpp_TypeInfo_var, L_7);
+		L_8 = InterfaceFuncInvoker0< bool >::Invoke(6, IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D_il2cpp_TypeInfo_var, L_7);
 		if (!L_8)
 		{
 			goto IL_003c;
